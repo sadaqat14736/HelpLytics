@@ -16,6 +16,10 @@ dbCon()
 
 app.use("/api/auth", authRoute)
 
+
+
+// confirmation 
+
 app.get("/", (req, res) => {
     res.send("app is working")
 })
